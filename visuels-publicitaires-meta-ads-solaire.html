@@ -19,6 +19,17 @@
   <!-- Même système visuel que la page d'accueil Créastudio Ads :
        fond #0A0A0A, cartes #121212, bordures #222222, orange #ff6100, rouge #c60909,
        Montserrat (titres) / Inter (texte). CSS intégré pour une page autonome. -->
+  <!-- Tailwind CSS CDN (même configuration que index.html, pour le footer) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: { extend: {
+        colors: { dark:'#0A0A0A', darkCard:'#121212', darkBorder:'#222222', accentOrange:'#ff6100', accentRed:'#c60909' },
+        fontFamily: { sans:['Inter','sans-serif'], montserrat:['Montserrat','sans-serif'] }
+      } }
+    }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
@@ -224,23 +235,11 @@
     .final h2{font-weight:900;font-size:clamp(2rem,5vw,3.2rem);letter-spacing:-.02em;margin-bottom:1.5rem}
     .final .lead{max-width:42rem;margin:0 auto 2.5rem}
 
-    footer{background:var(--dark);border-top:1px solid var(--border);padding:5rem 0 3rem}
-    .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:3rem;padding-bottom:4rem;border-bottom:1px solid var(--border)}
-    footer .logo img{height:2.5rem}
-    footer .logo-name{font-size:1.25rem}
-    footer .about{color:var(--muted);font-size:.875rem;font-weight:300;max-width:24rem;line-height:1.75;margin-top:1rem}
-    footer h3{font-size:.875rem;text-transform:uppercase;letter-spacing:.08em;margin-bottom:1rem}
-    footer ul{list-style:none;font-size:.875rem;color:var(--muted);font-weight:300}
-    footer ul a{display:inline-block;padding:.375rem 0;transition:color .2s}
-    footer ul a:hover{color:var(--orange)}
-    footer .strong{color:#fff;font-weight:500}
-    .copyright{padding-top:2rem;font-size:.75rem;color:var(--faint);font-weight:300}
 
 
     @media (max-width:900px){
       .grid3,.deliv-grid{grid-template-columns:1fr}
       .grid2,.pricing{grid-template-columns:1fr}
-      .footer-grid{grid-template-columns:1fr}
     }
     @media (max-width:767px){
       nav.main{display:none}
@@ -295,7 +294,7 @@
   <div class="wrap center" style="position:relative;z-index:1">
     <div class="badge reveal"><span class="dot"></span>Création de visuels Meta Ads — Solaire</div>
     <h1 class="reveal">Visuels publicitaires<br>Meta Ads<br>pour <span class="grad">installateurs solaires</span></h1>
-    <p class="lead reveal">Je crée vos statiques et carrousels Meta Ads prêts à diffuser, en formats 4:5 et 9:16. Service disponible en direct pour les entreprises du solaire, ou en marque blanche pour les agences et media buyers.</p>
+    <p class="lead reveal">Des visuels pensés pour générer des demandes de devis d’installation solaire dans votre zone, pas des clics curieux. Statiques et carrousels 4:5 et 9:16 prêts à diffuser, en direct ou en marque blanche pour les agences et media buyers qui pilotent des comptes installateurs.</p>
     <div class="cta-row reveal">
       <a class="btn btn-red btn-lg glow-red" href="index.html#contact">Demander mes visuels solaires <i class="fa-solid fa-arrow-right"></i></a>
       <a class="btn btn-ghost btn-lg" href="#tarifs">Voir les offres</a>
@@ -353,19 +352,19 @@
         <button type="button" class="other-visual" data-gallery-src="cas 2.png" data-gallery-caption="Visuel publicitaire solaire" onclick="openModal('cas 2.png', 'Visuel publicitaire solaire')" aria-label="Agrandir un autre visuel publicitaire solaire">
           <img src="cas%202.png" alt="Autre visuel publicitaire Meta Ads pour le solaire" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/600x750/121212/ff6100?text=Visuel+solaire';">
         </button>
-        <button type="button" class="other-visual" data-gallery-src="cas s3.png" data-gallery-caption="Visuel publicitaire solaire" onclick="openModal('cas 3.png', 'Visuel publicitaire solaire')" aria-label="Agrandir un autre visuel publicitaire solaire">
+        <button type="button" class="other-visual" data-gallery-src="cas s3.png" data-gallery-caption="Visuel publicitaire solaire" onclick="openModal('cas s3.png', 'Visuel publicitaire solaire')" aria-label="Agrandir un autre visuel publicitaire solaire">
           <img src="cas s3.png" alt="Autre visuel publicitaire Meta Ads pour le solaire" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/600x750/121212/ff6100?text=Visuel+solaire';">
         </button>
-        <button type="button" class="other-visual" data-gallery-src="cas s4.png" data-gallery-caption="Visuel publicitaire solaire" onclick="openModal('cas 4.png', 'Visuel publicitaire solaire')" aria-label="Agrandir un autre visuel publicitaire solaire">
+        <button type="button" class="other-visual" data-gallery-src="cas s4.png" data-gallery-caption="Visuel publicitaire solaire" onclick="openModal('cas s4.png', 'Visuel publicitaire solaire')" aria-label="Agrandir un autre visuel publicitaire solaire">
           <img src="cas s4.png" alt="Autre visuel publicitaire Meta Ads pour le solaire" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/600x750/121212/ff6100?text=Visuel+solaire';">
         </button>
-        <button type="button" class="other-visual" data-gallery-src="cas s5.png" data-gallery-caption="Visuel publicitaire solaire" onclick="openModal('cas 5.png', 'Visuel publicitaire solaire')" aria-label="Agrandir un autre visuel publicitaire solaire">
+        <button type="button" class="other-visual" data-gallery-src="cas s5.png" data-gallery-caption="Visuel publicitaire solaire" onclick="openModal('cas s5.png', 'Visuel publicitaire solaire')" aria-label="Agrandir un autre visuel publicitaire solaire">
           <img src="cas s5.png" alt="Autre visuel publicitaire Meta Ads pour le solaire" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/600x750/121212/ff6100?text=Visuel+solaire';">
         </button>
-        <button type="button" class="other-visual" data-gallery-src="cas s6.png" data-gallery-caption="Visuel publicitaire solaire" onclick="openModal('cas 6.png', 'Visuel publicitaire solaire')" aria-label="Agrandir un autre visuel publicitaire solaire">
+        <button type="button" class="other-visual" data-gallery-src="cas s6.png" data-gallery-caption="Visuel publicitaire solaire" onclick="openModal('cas s6.png', 'Visuel publicitaire solaire')" aria-label="Agrandir un autre visuel publicitaire solaire">
           <img src="cas s6.png" alt="Autre visuel publicitaire Meta Ads pour le solaire" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/600x750/121212/ff6100?text=Visuel+solaire';">
         </button>
-        <button type="button" class="other-visual" data-gallery-src="cas s7.png" data-gallery-caption="Visuel publicitaire solaire" onclick="openModal('cas 7.png', 'Visuel publicitaire solaire')" aria-label="Agrandir un autre visuel publicitaire solaire">
+        <button type="button" class="other-visual" data-gallery-src="cas s7.png" data-gallery-caption="Visuel publicitaire solaire" onclick="openModal('cas s7.png', 'Visuel publicitaire solaire')" aria-label="Agrandir un autre visuel publicitaire solaire">
           <img src="cas s7.png" alt="Autre visuel publicitaire Meta Ads pour le solaire" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/600x750/121212/ff6100?text=Visuel+solaire';">
         </button>
         <!-- Ajouter ici les prochains visuels solaires, sans données associées.
@@ -384,23 +383,23 @@
     <div class="section-head reveal">
       <span class="kicker">Le service</span>
       <h2 class="big">Vous gardez la campagne.<br>Je produis les visuels.</h2>
-      <p class="lead">À partir de votre brief, je crée des statiques et carrousels adaptés à votre offre solaire, votre zone d’intervention et le type de demandes que vous voulez recevoir.</p>
+      <p class="lead">Votre marché est local et votre planning de pose se remplit par zone : les visuels sont donc construits autour de votre offre réelle, de votre secteur d’intervention et du type de demandes que vos équipes peuvent traiter.</p>
     </div>
     <div class="grid3">
       <div class="card card-dark reveal">
         <i class="fa-solid fa-file-lines icon"></i>
         <h3 class="lg">1. Vous envoyez le brief</h3>
-        <p>Votre offre, votre zone, votre cible, vos éléments de marque et, si vous en avez, vos photos d’installations.</p>
+        <p>Votre offre (installation, batterie, maintenance…), votre zone d’intervention, le profil de client visé, vos éléments de marque et vos photos de chantiers ou de toitures équipées si vous en avez.</p>
       </div>
       <div class="card card-dark reveal">
         <i class="fa-solid fa-pen-nib icon"></i>
         <h3 class="lg">2. Je crée les visuels</h3>
-        <p>Plusieurs concepts distincts à tester, composés uniquement avec les informations que vous avez validées.</p>
+        <p>Plusieurs concepts distincts à tester : preuve de chantier, offre validée, demande de devis. Uniquement avec les informations et chiffres que vous avez confirmés.</p>
       </div>
       <div class="card card-dark reveal">
         <i class="fa-solid fa-circle-check icon"></i>
         <h3 class="lg">3. Vous diffusez</h3>
-        <p>Vous recevez les fichiers en 4:5 et 9:16, prêts à importer dans vos campagnes Meta Ads.</p>
+        <p>Vous recevez les fichiers en 4:5 et 9:16, prêts à importer dans vos campagnes Meta Ads, vers votre formulaire de demande de devis ou votre prise de rendez-vous.</p>
       </div>
     </div>
     <div class="cta-row reveal" style="margin-top:3rem">
@@ -421,7 +420,7 @@
       <div class="plan reveal">
         <span class="tag">Test &amp; validation</span>
         <h3>Pack Découverte</h3>
-        <p class="desc">Pour tester la collaboration sur vos campagnes solaires, sans engagement.</p>
+        <p class="desc">Pour tester de nouveaux angles sur un compte installateur, sans engagement.</p>
         <div class="price"><b>200&nbsp;€</b><span>/ paiement unique</span></div>
         <ul class="tick">
           <li><i class="fa-solid fa-check ok"></i><span><strong>Concepts créatifs</strong> définis à partir de votre brief.</span></li>
@@ -436,7 +435,7 @@
         <span class="flag">Recommandé agences</span>
         <span class="tag">Flux régulier</span>
         <h3>Pack Partenaire</h3>
-        <p class="desc">Pour alimenter vos comptes solaires — ou ceux de vos clients — chaque mois, sans recruter.</p>
+        <p class="desc">Pour renouveler les créas de vos comptes installateurs — ou de ceux de vos clients — chaque mois, sans recruter.</p>
         <div class="price"><b>800&nbsp;€</b><span>/ mois, engagement 3 mois</span></div>
         <ul class="tick">
           <li><i class="fa-solid fa-check ok"></i><span><strong>Nouveaux concepts</strong> au fil de vos campagnes.</span></li>
@@ -497,43 +496,56 @@
   <div class="halo halo-o" style="width:500px;height:500px;top:50%;left:50%;transform:translate(-50%,-50%)"></div>
   <div class="wrap-narrow center reveal" style="position:relative;z-index:1">
     <h2>Besoin de visuels Meta Ads<br><span class="grad">pour votre activité solaire ?</span></h2>
-    <p class="lead">Décrivez votre offre, votre zone et vos besoins en quelques lignes. Je vous répondrai avec une proposition concrète, sans engagement.</p>
+    <p class="lead">Décrivez votre offre, votre zone d’intervention et le volume de demandes que vous pouvez traiter. Je vous répondrai avec une proposition concrète, sans engagement.</p>
     <a class="btn btn-red btn-lg glow-red" href="index.html#contact">Demander mes visuels solaires <i class="fa-solid fa-arrow-right"></i></a>
   </div>
 </section>
 
-<footer>
-  <div class="wrap-wide">
-    <div class="footer-grid">
-      <div>
-        <div class="logo">
-          <img src="logo.png" alt="Créastudio Logo" onerror="this.style.display='none'">
-          <span class="logo-name">CRÉASTUDIO<span>.</span></span>
+<!-- 9. Footer Style Agence d'Élite (Liens mis à jour) -->
+    <footer class="bg-dark border-t border-darkBorder pt-20 pb-12">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-12 pb-16 border-b border-darkBorder">
+            <div class="md:col-span-2 space-y-4">
+                <div class="flex items-center gap-3.5">
+                    <img src="logo.png" alt="Créastudio Logo" class="h-10 w-auto object-contain" onerror="this.src='https://placehold.co/40x40/ff6100/ffffff?text=C'">
+                    <span class="font-montserrat font-extrabold text-xl tracking-tight text-white">CRÉASTUDIO<span class="text-accentOrange">.</span></span>
+                </div>
+                <p class="text-gray-400 text-sm font-light max-w-sm leading-relaxed">
+                    Studio d'ingénierie publicitaire et de Creative Strategy ultra-spécialisé dans la conception de visuels Meta Ads à haute performance pour la génération de prospects.
+                </p>
+                <div class="pt-2 flex items-center gap-4">
+                    <a href="mailto:mail.creastudio@gmail.com" title="Envoyer un email" class="w-10 h-10 rounded-full bg-darkCard border border-darkBorder flex items-center justify-center text-gray-300 hover:text-accentOrange hover:border-accentOrange transition-colors"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="https://www.linkedin.com/in/j%C3%A9r%C3%A9my-sautron-3428b4269/" target="_blank" rel="noopener noreferrer" title="LinkedIn" class="w-10 h-10 rounded-full bg-darkCard border border-darkBorder flex items-center justify-center text-gray-300 hover:text-accentOrange hover:border-accentOrange transition-colors"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://www.facebook.com/profile.php?id=61560014023079" target="_blank" rel="noopener noreferrer" title="Facebook" class="w-10 h-10 rounded-full bg-darkCard border border-darkBorder flex items-center justify-center text-gray-300 hover:text-accentOrange hover:border-accentOrange transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+                </div>
+            </div>
+            <div class="space-y-4">
+                <h4 class="font-montserrat font-bold text-white text-sm uppercase tracking-wider">Pages</h4>
+                <ul class="space-y-2.5 text-sm text-gray-400 font-light">
+                    <li><a href="index.html" class="hover:text-accentOrange transition-colors">Accueil</a></li>
+                    <li><a href="resultats.html" class="hover:text-accentOrange transition-colors">Résultats</a></li>
+                    <li><a href="creative-strategist-media-buyers.html" class="hover:text-accentOrange transition-colors">Media buyers en marque blanche</a></li>
+                    <li><a href="statiques-meta-ads-generation-leads.html" class="hover:text-accentOrange transition-colors">Statiques pour generation de leads</a></li>
+                    <li><a href="visuels-publicitaires-meta-ads-solaire.html" class="hover:text-accentOrange transition-colors">Visuels Meta Ads pour le solaire</a></li>
+                    <li><a href="visuels-publicitaires-meta-ads-cuisinistes.html" class="hover:text-accentOrange transition-colors">Visuels Meta Ads pour les cuisinistes</a></li>
+                    <li><a href="blog/index.html" class="hover:text-accentOrange transition-colors">Blog</a></li>
+                    <li><a href="index.html#tarifs" class="hover:text-accentOrange transition-colors">Tarifs</a></li>
+                </ul>
+            </div>
+            <div class="space-y-4">
+                <h4 class="font-montserrat font-bold text-white text-sm uppercase tracking-wider">Informations</h4>
+                <ul class="space-y-2.5 text-sm text-gray-400 font-light">
+                    <li><a href="index.html#contact" class="hover:text-accentOrange transition-colors font-medium text-white">Réserver un Audit</a></li>
+                    <li><a href="mailto:mail.creastudio@gmail.com" class="hover:text-accentOrange transition-colors">mail.creastudio@gmail.com</a></li>
+                    <li><a href="mentions-legales.html" class="hover:text-accentOrange transition-colors">Mentions Légales</a></li>
+                    <li><a href="confidentialite.html" class="hover:text-accentOrange transition-colors">Politique de Confidentialité</a></li>
+                </ul>
+            </div>
         </div>
-        <p class="about">Studio de creative strategy spécialisé dans les statiques et carrousels Meta Ads, pour des secteurs variés dont le solaire, en direct ou en marque blanche pour media buyers et agences.</p>
-      </div>
-      <div>
-        <h3>Pages</h3>
-        <ul>
-          <li><a href="index.html">Accueil</a></li>
-          <li><a href="resultats.html">Résultats</a></li>
-          <li><a href="blog/index.html">Blog</a></li>
-          <li><a href="creative-strategist-media-buyers.html">Media buyers en marque blanche</a></li>
-          <li><a href="statiques-meta-ads-generation-leads.html">Statiques Meta Ads génération de leads</a></li>
-          <li><a href="index.html#tarifs">Tarifs</a></li>
-        </ul>
-      </div>
-      <div>
-        <h3>Informations</h3>
-        <ul>
-          <li><a class="strong" href="index.html#contact">Réserver un Audit</a></li>
-          <li><a href="mentions-legales.html">Mentions Légales</a></li>
-          <li><a href="confidentialite.html">Politique de Confidentialité</a></li>
-        </ul>
-      </div>
+        <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500 font-light">
+            <p>&copy; 2026 Créastudio. Tous droits réservés.</p>
+        </div>
     </div>
-    <div class="copyright"><p>&copy; 2026 Créastudio Ads. Tous droits réservés.</p></div>
-  </div>
 </footer>
 
 <script>

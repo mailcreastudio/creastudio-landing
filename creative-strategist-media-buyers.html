@@ -7,18 +7,29 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Creative strategist Meta Ads pour media buyers en marque blanche | Créastudio Ads</title>
-  <meta name="description" content="Déléguez la veille, les angles et la production de vos statiques Meta Ads. Partenaire creative strategy en marque blanche pour media buyers et agences, quel que soit le secteur de leurs clients.">
+  <meta name="description" content="Déléguez les angles et la production de vos statiques Meta Ads. Partenaire creative strategy en marque blanche pour media buyers et agences, quel que soit le secteur de leurs clients.">
   <link rel="canonical" href="https://www.creastudio-ads.fr/creative-strategist-media-buyers.html">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="Créastudio Ads">
   <meta property="og:title" content="Creative strategist Meta Ads pour media buyers en marque blanche | Créastudio Ads">
-  <meta property="og:description" content="Déléguez la veille, les angles et la production de vos statiques Meta Ads. Partenaire creative strategy en marque blanche pour media buyers et agences, quel que soit le secteur de leurs clients.">
+  <meta property="og:description" content="Déléguez les angles et la production de vos statiques Meta Ads. Partenaire creative strategy en marque blanche pour media buyers et agences, quel que soit le secteur de leurs clients.">
   <meta property="og:url" content="https://www.creastudio-ads.fr/creative-strategist-media-buyers.html">
   <meta name="twitter:card" content="summary">
   <!-- Même système visuel que la page d'accueil Créastudio Ads :
        fond #0A0A0A, cartes #121212, bordures #222222, orange #ff6100, rouge #c60909,
        Montserrat (titres) / Inter (texte). CSS intégré pour une page autonome. -->
+  <!-- Tailwind CSS CDN (même configuration que index.html, pour le footer) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: { extend: {
+        colors: { dark:'#0A0A0A', darkCard:'#121212', darkBorder:'#222222', accentOrange:'#ff6100', accentRed:'#c60909' },
+        fontFamily: { sans:['Inter','sans-serif'], montserrat:['Montserrat','sans-serif'] }
+      } }
+    }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
@@ -184,27 +195,32 @@
     .faq-btn i.rot{transform:rotate(180deg)}
     .faq-body{padding:0 1.5rem 1.5rem;color:var(--muted);font-size:.875rem;font-weight:300;line-height:1.75}
 
+    .proof-visual{display:block;max-width:240px;margin:2rem auto 0;width:100%}
+    .proof-visual-frame{display:block;position:relative;width:100%;cursor:pointer;text-align:left;font:inherit;border:1px solid rgba(255,97,0,.45);border-radius:1.25rem;padding:.5rem;background:linear-gradient(180deg,rgba(255,97,0,.16),rgba(18,18,18,.4));box-shadow:0 24px 50px -24px rgba(255,97,0,.45)}
+    .proof-visual img{display:block;width:100%;height:auto;border-radius:.9rem}
+    .proof-visual-badge{position:absolute;top:.75rem;left:.75rem;white-space:nowrap;background:var(--orange);color:var(--dark);font-size:.65rem;font-weight:900;letter-spacing:.06em;text-transform:uppercase;padding:.3rem .65rem;border-radius:999px;z-index:1}
+    .proof-visual figcaption{color:var(--faint);font-size:.8rem;text-align:center;margin-top:.85rem;line-height:1.5}
+    @media (max-width:767px){.proof-visual{max-width:220px}}
+    .proof-visual-overlay{position:absolute;inset:.5rem;border-radius:.9rem;background:rgba(0,0,0,.45);opacity:0;transition:opacity .2s;display:flex;align-items:center;justify-content:center;pointer-events:none}
+    .proof-visual-frame:hover .proof-visual-overlay,.proof-visual-frame:focus-visible .proof-visual-overlay{opacity:1}
+    .proof-visual-overlay span{background:var(--orange);color:var(--dark);font-weight:800;font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;padding:.45rem .8rem;border-radius:999px}
+    .image-modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:1rem;background:rgba(0,0,0,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+    .image-modal.open{display:flex}
+    .image-modal-card{position:relative;width:min(92vw,620px);max-height:92vh;background:var(--card);border:1px solid var(--border);border-radius:1.5rem;padding:1rem;text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.65)}
+    .image-modal-card img{display:block;max-width:100%;max-height:78vh;width:auto;height:auto;margin:.5rem auto 0;border-radius:1rem;object-fit:contain;cursor:pointer}
+    .image-modal-close{position:absolute;top:1rem;right:1rem;z-index:2;width:2.75rem;height:2.75rem;border-radius:999px;border:1px solid var(--border);background:var(--dark);color:#d1d5db;font-size:1.25rem;cursor:pointer;display:flex;align-items:center;justify-content:center}
+    .image-modal-close:hover{color:#fff;border-color:var(--orange)}
+    .image-modal-caption{color:var(--muted);font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;margin-top:1rem}
+    body.modal-open{overflow:hidden}
     .final{overflow:hidden}
     .final h2{font-weight:900;font-size:clamp(2rem,5vw,3.2rem);letter-spacing:-.02em;margin-bottom:1.5rem}
     .final .lead{max-width:42rem;margin:0 auto 2.5rem}
 
-    footer{background:var(--dark);border-top:1px solid var(--border);padding:5rem 0 3rem}
-    .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:3rem;padding-bottom:4rem;border-bottom:1px solid var(--border)}
-    footer .logo img{height:2.5rem}
-    footer .logo-name{font-size:1.25rem}
-    footer .about{color:var(--muted);font-size:.875rem;font-weight:300;max-width:24rem;line-height:1.75;margin-top:1rem}
-    footer h3{font-size:.875rem;text-transform:uppercase;letter-spacing:.08em;margin-bottom:1rem}
-    footer ul{list-style:none;font-size:.875rem;color:var(--muted);font-weight:300}
-    footer ul a{display:inline-block;padding:.375rem 0;transition:color .2s}
-    footer ul a:hover{color:var(--orange)}
-    footer .strong{color:#fff;font-weight:500}
-    .copyright{padding-top:2rem;font-size:.75rem;color:var(--faint);font-weight:300}
 
     @media (max-width:900px){
       .grid4{grid-template-columns:1fr 1fr}
       .grid3,.deliv-grid{grid-template-columns:1fr}
       .grid2,.pricing{grid-template-columns:1fr}
-      .footer-grid{grid-template-columns:1fr}
     }
     @media (max-width:767px){
       nav.main{display:none}
@@ -254,16 +270,15 @@
   <div class="wrap center" style="position:relative;z-index:1">
     <div class="badge reveal"><span class="dot"></span>Partenaire créatif en marque blanche</div>
     <h1 class="reveal">Vous pilotez les campagnes.<br><span class="grad">Je produis les créas,</span><br>en marque blanche.</h1>
-    <p class="lead reveal">Media buyers et agences, quel que soit le secteur de vos clients : vous gardez la relation client, je m’occupe de la veille, des angles et de la production de vos statiques et carrousels Meta Ads en 4:5 et 9:16. Votre client final ne voit que votre marque.</p>
+    <p class="lead reveal">Media buyers et agences, quel que soit le secteur de vos clients : vous gardez la relation client, je m’occupe des angles et de la production de vos statiques et carrousels Meta Ads en 4:5 et 9:16. Votre client final ne voit que votre marque.</p>
     <div class="cta-row reveal">
       <a class="btn btn-red btn-lg glow-red" href="index.html#contact">Déléguer mes créas <i class="fa-solid fa-arrow-right"></i></a>
       <a class="btn btn-ghost btn-lg" href="#fonctionnement">Comment ça fonctionne</a>
     </div>
     <div class="checks reveal">
-      <span><i class="fa-solid fa-check"></i>Veille concurrentielle</span>
-      <span><i class="fa-solid fa-check"></i>Angles retravaillés</span>
+      <span><i class="fa-solid fa-check"></i>Angles distincts à tester</span>
       <span><i class="fa-solid fa-check"></i>Formats 4:5 &amp; 9:16</span>
-      <span><i class="fa-solid fa-check"></i>Client final jamais nommé</span>
+      <span><i class="fa-solid fa-check"></i>Sous votre marque uniquement</span>
     </div>
   </div>
 </section>
@@ -282,7 +297,7 @@
       <h3>Ce qui freine vos tests :</h3>
       <ul class="tick">
         <li><i class="fa-solid fa-xmark x"></i><span><strong>Fatigue créative :</strong> les visuels qui marchaient perdent en efficacité à force d’être vus.</span></li>
-        <li><i class="fa-solid fa-xmark x"></i><span><strong>Manque de temps :</strong> la veille et la recherche d’angles prennent des heures chaque semaine.</span></li>
+        <li><i class="fa-solid fa-xmark x"></i><span><strong>Manque de temps :</strong> la recherche d’angles prend des heures chaque semaine.</span></li>
         <li><i class="fa-solid fa-xmark x"></i><span><strong>Angles épuisés :</strong> difficile de trouver de nouvelles accroches sans regarder ce que font les autres.</span></li>
         <li><i class="fa-solid fa-xmark x"></i><span><strong>Production irrégulière :</strong> un batch de créas quand il reste du temps, puis plus rien pendant des semaines.</span></li>
         <li><i class="fa-solid fa-check ok"></i><span><strong>La réponse :</strong> un flux régulier de créas prêtes à tester, livrées sous votre marque.</span></li>
@@ -301,7 +316,7 @@
     </div>
     <div class="grid4">
       <div class="card reveal"><div class="num">01</div><h3>Vous envoyez le brief</h3><p>Offre, cible, secteur, éléments de marque de votre client, ce qui a déjà été testé. Un brief court suffit pour démarrer.</p></div>
-      <div class="card reveal"><div class="num">02</div><h3>Veille et angles</h3><p>Je regarde ce qui se fait chez les annonceurs comparables, je repère les angles qui reviennent et je les retravaille pour le cas de votre client.</p></div>
+      <div class="card reveal"><div class="num">02</div><h3>Angles</h3><p>À partir de votre brief, je construis des angles distincts et je les retravaille pour le cas de votre client.</p></div>
       <div class="card reveal"><div class="num">03</div><h3>Production</h3><p>Statiques et carrousels déclinés en 4:5 et 9:16, relus et contrôlés avant envoi : lisibilité, contraste, orthographe, conformité Meta.</p></div>
       <div class="card reveal"><div class="num">04</div><h3>Livraison sous votre marque</h3><p>Vous recevez les fichiers prêts à diffuser et vous les présentez à votre client comme ceux de votre équipe : ni logo ni mention Créastudio sur les visuels. Si certains sont présentés dans notre portfolio, c’est uniquement sous forme anonymisée, sans rien qui permette d’identifier votre client.</p></div>
     </div>
@@ -316,7 +331,7 @@
       <h2 class="big">Trois étapes, à chaque batch de créas.</h2>
     </div>
     <div class="grid3">
-      <div class="card card-dark reveal"><i class="fa-solid fa-magnifying-glass icon"></i><h3 class="lg">1. Veille concurrentielle</h3><p>Analyse des publicités actives des gros acteurs du secteur de votre client, en France et à l’international, pour partir de ce qui fonctionne déjà plutôt que d’une page blanche.</p></div>
+      <div class="card card-dark reveal"><i class="fa-solid fa-magnifying-glass icon"></i><h3 class="lg">1. Angles</h3><p>À partir de votre brief, je définis les angles à tester pour le secteur et la cible de votre client, plutôt que de partir d’une page blanche.</p></div>
       <div class="card card-dark reveal"><i class="fa-solid fa-pen-nib icon"></i><h3 class="lg">2. Angles et accroches</h3><p>Les patterns repérés sont retravaillés et adaptés à l’offre de votre client : interpellation claire de la cible, bénéfice concret, appel à l’action explicite. Jamais de copier-coller.</p></div>
       <div class="card card-dark reveal"><i class="fa-solid fa-circle-check icon"></i><h3 class="lg">3. Production et contrôle</h3><p>Composition des visuels, déclinaisons 4:5 et 9:16, puis contrôle final à taille de feed : lisibilité sur mobile, zones de sécurité, orthographe et règles publicitaires Meta.</p></div>
     </div>
@@ -352,7 +367,15 @@
           <div class="stat"><small>Durée</small><b>48h</b></div>
         </div>
       </div>
-      <p>Créas produites en marque blanche pour l’agence, qui a gardé la main sur la campagne et la relation avec son client final. Le détail du cas est raconté dans l’article dédié.</p>
+      <figure class="proof-visual">
+        <button type="button" class="proof-visual-frame" id="proof-visual-btn" aria-label="Agrandir le visuel du cas">
+          <span class="proof-visual-badge">Visuel du cas</span>
+          <img src="cas 1.png" alt="Visuel publicitaire solaire — 50+ leads qualifiés en moins de 2 jours" loading="lazy">
+          <span class="proof-visual-overlay"><span><i class="fa-solid fa-magnifying-glass-plus"></i> Agrandir</span></span>
+        </button>
+        <figcaption>Cliquez pour agrandir. Visuel anonymisé : logo et identité du client masqués par confidentialité.</figcaption>
+      </figure>
+      <p style="margin-top:2rem">Créas produites en marque blanche pour l’agence, qui a gardé la main sur la campagne et la relation avec son client final. Le détail du cas est raconté dans l’article dédié.</p>
       <div class="cta-row">
         <a class="btn btn-outline btn-sm" style="padding:.875rem 1.5rem" href="articles/meta-ads-50-prospects-en-2-jours.html">Lire l’étude de cas <i class="fa-solid fa-arrow-right" style="color:var(--orange)"></i></a>
         <a class="btn btn-ghost btn-sm" style="padding:.875rem 1.5rem" href="resultats.html"><i class="fa-solid fa-chart-line" style="color:var(--orange)"></i> Voir la page Résultats</a>
@@ -376,7 +399,7 @@
         <p class="desc">Pour tester la collaboration sur une campagne ou un client, sans engagement.</p>
         <div class="price"><b>200&nbsp;€</b><span>/ paiement unique</span></div>
         <ul class="tick">
-          <li><i class="fa-solid fa-check ok"></i><span><strong>Veille et angles</strong> à partir de votre brief.</span></li>
+          <li><i class="fa-solid fa-check ok"></i><span><strong>Angles</strong> à partir de votre brief.</span></li>
           <li><i class="fa-solid fa-check ok"></i><span><strong>4 visuels distincts</strong> déclinés en 4:5 et 9:16.</span></li>
           <li><i class="fa-solid fa-check ok"></i><span><strong>Livraison sous 48 à 72 h</strong> après réception du brief et des assets.</span></li>
           <li><i class="fa-solid fa-check ok"></i><span>Livrés en marque blanche, prêts à présenter à votre client.</span></li>
@@ -391,7 +414,7 @@
         <p class="desc">Pour alimenter plusieurs comptes chaque mois sans recruter ni gérer un freelance de plus.</p>
         <div class="price"><b>800&nbsp;€</b><span>/ mois, engagement 3 mois</span></div>
         <ul class="tick">
-          <li><i class="fa-solid fa-check ok"></i><span><strong>Veille et nouveaux angles</strong> en continu, au fil de vos campagnes.</span></li>
+          <li><i class="fa-solid fa-check ok"></i><span><strong>Nouveaux angles</strong> en continu, au fil de vos campagnes.</span></li>
           <li><i class="fa-solid fa-check ok"></i><span><strong>Production cadencée</strong> selon vos priorités et vos comptes.</span></li>
           <li><i class="fa-solid fa-check ok"></i><span><strong>Déclinaisons 4:5 et 9:16</strong> sur chaque visuel.</span></li>
           <li><i class="fa-solid fa-check ok"></i><span>Un interlocuteur unique, en marque blanche pour vos clients.</span></li>
@@ -426,11 +449,11 @@
       </div>
       <div class="faq-item">
         <button class="faq-btn" aria-expanded="false"><span>De quoi avez-vous besoin pour démarrer ?</span><i class="fa-solid fa-chevron-down"></i></button>
-        <div class="faq-body hidden">D’un brief court : l’offre de votre client, sa cible, son marché, ses éléments de marque (logo, couleurs, photos si vous en avez) et, si possible, les créas déjà testées avec leurs résultats. Le reste — veille, angles, composition — est pris en charge ici.</div>
+        <div class="faq-body hidden">D’un brief court : l’offre de votre client, sa cible, son marché, ses éléments de marque (logo, couleurs, photos si vous en avez) et, si possible, les créas déjà testées avec leurs résultats. Le reste — angles et composition — est pris en charge ici.</div>
       </div>
       <div class="faq-item">
         <button class="faq-btn" aria-expanded="false"><span>Sur quels secteurs travaillez-vous ?</span><i class="fa-solid fa-chevron-down"></i></button>
-        <div class="faq-body hidden">Des secteurs variés : services, commerce, e-commerce, formation, immobilier, santé et bien-être, restauration, artisanat, B2B, B2C et génération de leads. Je m’adapte au marché de votre client plutôt que de limiter l’offre à une seule niche — sans prétendre une expertise égale dans tous les secteurs. La méthode reste la même à chaque fois : veille du secteur, angles retravaillés, interpellation claire de la cible et production des visuels.</div>
+        <div class="faq-body hidden">Des secteurs variés : services, commerce, e-commerce, formation, immobilier, santé et bien-être, restauration, artisanat, B2B, B2C et génération de leads. Je m’adapte au marché de votre client plutôt que de limiter l’offre à une seule niche — sans prétendre une expertise égale dans tous les secteurs. La méthode reste la même à chaque fois : angles retravaillés, interpellation claire de la cible et production des visuels.</div>
       </div>
       <div class="faq-item">
         <button class="faq-btn" aria-expanded="false"><span>Quels formats sont livrés ?</span><i class="fa-solid fa-chevron-down"></i></button>
@@ -450,37 +473,51 @@
   </div>
 </section>
 
-<footer>
-  <div class="wrap-wide">
-    <div class="footer-grid">
-      <div>
-        <div class="logo">
-          <img src="logo.png" alt="Créastudio Logo" onerror="this.style.display='none'">
-          <span class="logo-name">CRÉASTUDIO<span>.</span></span>
+<!-- 9. Footer Style Agence d'Élite (Liens mis à jour) -->
+    <footer class="bg-dark border-t border-darkBorder pt-20 pb-12">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-12 pb-16 border-b border-darkBorder">
+            <div class="md:col-span-2 space-y-4">
+                <div class="flex items-center gap-3.5">
+                    <img src="logo.png" alt="Créastudio Logo" class="h-10 w-auto object-contain" onerror="this.src='https://placehold.co/40x40/ff6100/ffffff?text=C'">
+                    <span class="font-montserrat font-extrabold text-xl tracking-tight text-white">CRÉASTUDIO<span class="text-accentOrange">.</span></span>
+                </div>
+                <p class="text-gray-400 text-sm font-light max-w-sm leading-relaxed">
+                    Studio d'ingénierie publicitaire et de Creative Strategy ultra-spécialisé dans la conception de visuels Meta Ads à haute performance pour la génération de prospects.
+                </p>
+                <div class="pt-2 flex items-center gap-4">
+                    <a href="mailto:mail.creastudio@gmail.com" title="Envoyer un email" class="w-10 h-10 rounded-full bg-darkCard border border-darkBorder flex items-center justify-center text-gray-300 hover:text-accentOrange hover:border-accentOrange transition-colors"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="https://www.linkedin.com/in/j%C3%A9r%C3%A9my-sautron-3428b4269/" target="_blank" rel="noopener noreferrer" title="LinkedIn" class="w-10 h-10 rounded-full bg-darkCard border border-darkBorder flex items-center justify-center text-gray-300 hover:text-accentOrange hover:border-accentOrange transition-colors"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://www.facebook.com/profile.php?id=61560014023079" target="_blank" rel="noopener noreferrer" title="Facebook" class="w-10 h-10 rounded-full bg-darkCard border border-darkBorder flex items-center justify-center text-gray-300 hover:text-accentOrange hover:border-accentOrange transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+                </div>
+            </div>
+            <div class="space-y-4">
+                <h4 class="font-montserrat font-bold text-white text-sm uppercase tracking-wider">Pages</h4>
+                <ul class="space-y-2.5 text-sm text-gray-400 font-light">
+                    <li><a href="index.html" class="hover:text-accentOrange transition-colors">Accueil</a></li>
+                    <li><a href="resultats.html" class="hover:text-accentOrange transition-colors">Résultats</a></li>
+                    <li><a href="creative-strategist-media-buyers.html" class="hover:text-accentOrange transition-colors">Media buyers en marque blanche</a></li>
+                    <li><a href="statiques-meta-ads-generation-leads.html" class="hover:text-accentOrange transition-colors">Statiques pour generation de leads</a></li>
+                    <li><a href="visuels-publicitaires-meta-ads-solaire.html" class="hover:text-accentOrange transition-colors">Visuels Meta Ads pour le solaire</a></li>
+                    <li><a href="visuels-publicitaires-meta-ads-cuisinistes.html" class="hover:text-accentOrange transition-colors">Visuels Meta Ads pour les cuisinistes</a></li>
+                    <li><a href="blog/index.html" class="hover:text-accentOrange transition-colors">Blog</a></li>
+                    <li><a href="index.html#tarifs" class="hover:text-accentOrange transition-colors">Tarifs</a></li>
+                </ul>
+            </div>
+            <div class="space-y-4">
+                <h4 class="font-montserrat font-bold text-white text-sm uppercase tracking-wider">Informations</h4>
+                <ul class="space-y-2.5 text-sm text-gray-400 font-light">
+                    <li><a href="index.html#contact" class="hover:text-accentOrange transition-colors font-medium text-white">Réserver un Audit</a></li>
+                    <li><a href="mailto:mail.creastudio@gmail.com" class="hover:text-accentOrange transition-colors">mail.creastudio@gmail.com</a></li>
+                    <li><a href="mentions-legales.html" class="hover:text-accentOrange transition-colors">Mentions Légales</a></li>
+                    <li><a href="confidentialite.html" class="hover:text-accentOrange transition-colors">Politique de Confidentialité</a></li>
+                </ul>
+            </div>
         </div>
-        <p class="about">Studio de creative strategy spécialisé dans les statiques et carrousels Meta Ads, pour des secteurs variés, en direct ou en marque blanche pour media buyers et agences.</p>
-      </div>
-      <div>
-        <h3>Pages</h3>
-        <ul>
-          <li><a href="index.html">Accueil</a></li>
-          <li><a href="resultats.html">Résultats</a></li>
-          <li><a href="creative-strategist-media-buyers.html" class="hover:text-accentOrange transition-colors">Media buyers en marque blanche</a></li>
-          <li><a href="blog/index.html">Blog</a></li>
-          <li><a href="index.html#tarifs">Tarifs</a></li>
-        </ul>
-      </div>
-      <div>
-        <h3>Informations</h3>
-        <ul>
-          <li><a class="strong" href="index.html#contact">Réserver un Audit</a></li>
-          <li><a href="mentions-legales.html">Mentions Légales</a></li>
-          <li><a href="confidentialite.html">Politique de Confidentialité</a></li>
-        </ul>
-      </div>
+        <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500 font-light">
+            <p>&copy; 2026 Créastudio. Tous droits réservés.</p>
+        </div>
     </div>
-    <div class="copyright"><p>&copy; 2026 Créastudio Ads. Tous droits réservés.</p></div>
-  </div>
 </footer>
 
 <script>
@@ -531,6 +568,20 @@
       }
     });
   });
+</script>
+<div class="image-modal" id="image-modal" role="dialog" aria-modal="true" aria-label="Visuel agrandi">
+  <div class="image-modal-card">
+    <button type="button" class="image-modal-close" onclick="closeModal()" aria-label="Fermer">&times;</button>
+    <img id="modal-img" src="" alt="Visuel publicitaire agrandi" onclick="closeModal()">
+    <p class="image-modal-caption">Visuel anonymisé : logo et identité du client masqués par confidentialité.</p>
+  </div>
+</div>
+<script>
+  function openModal(src){var m=document.getElementById('image-modal');document.getElementById('modal-img').src=src;m.classList.add('open');document.body.classList.add('modal-open');}
+  function closeModal(){var m=document.getElementById('image-modal');m.classList.remove('open');document.body.classList.remove('modal-open');}
+  document.getElementById('proof-visual-btn').addEventListener('click',function(){openModal('cas 1.png');});
+  document.getElementById('image-modal').addEventListener('click',function(e){if(e.target===this)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
 </script>
 </body>
 </html>

@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+  PAGE À PUBLIER : statiques-meta-ads-generation-leads.html
+  (déposer ce fichier à la racine du dépôt GitHub, à côté de index.html)
+
+  OÙ AFFICHER LES LIENS VERS CETTE PAGE (à faire demain) :
+  1. ACCUEIL (index.html), dans le contenu : un bloc « Statiques Meta Ads
+     génération de leads » juste avant <section id="tarifs">, avec un bouton
+     vers statiques-meta-ads-generation-leads.html.
+  2. FOOTER de l'accueil, colonne « Pages », après « Résultats » :
+     <li><a href="statiques-meta-ads-generation-leads.html" class="hover:text-accentOrange transition-colors">Statiques génération de leads</a></li>
+  3. PAGE RÉSULTATS (resultats.html) : un bloc après les études de cas,
+     avant le footer, du type « Vous voulez des statiques pensées pour
+     générer des demandes qualifiées ? » + lien vers cette page.
+  4. ARTICLE Raven (articles/meta-ads-50-prospects-en-2-jours.html) :
+     une phrase de fin avec lien ../statiques-meta-ads-generation-leads.html
+     (attention au ../ car l'article est dans un sous-dossier).
+  5. PAGES SERVICES entre elles : footer de creative-strategist-media-buyers.html
+     et de visuels-publicitaires-meta-ads-solaire.html, colonne « Pages ».
+  6. SITEMAP : ajouter https://www.creastudio-ads.fr/statiques-meta-ads-generation-leads.html
+     dans sitemap.xml, puis demander l'indexation dans Search Console.
+  Ce commentaire peut être supprimé avant publication.
+  ============================================================
+-->
+<html lang="fr">
+<head>
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+  <link rel="shortcut icon" href="favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Statiques Meta Ads pour génération de leads | Créastudio Ads</title>
+  <meta name="description" content="Création de statiques et carrousels Meta Ads orientés demandes qualifiées : angles distincts, formats 4:5 et 9:16, tous secteurs.">
+  <link rel="canonical" href="https://www.creastudio-ads.fr/statiques-meta-ads-generation-leads.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Créastudio Ads">
+  <meta property="og:title" content="Statiques Meta Ads pour génération de leads | Créastudio Ads">
+  <meta property="og:description" content="Création de statiques et carrousels Meta Ads orientés demandes qualifiées : angles distincts, formats 4:5 et 9:16, tous secteurs.">
+  <meta property="og:url" content="https://www.creastudio-ads.fr/statiques-meta-ads-generation-leads.html">
+  <meta name="twitter:card" content="summary">
+  <!-- Même système visuel que la page d'accueil Créastudio Ads :
+       fond #0A0A0A, cartes #121212, bordures #222222, orange #ff6100, rouge #c60909,
+       Montserrat (titres) / Inter (texte). CSS intégré pour une page autonome. -->
+  <!-- Tailwind CSS CDN (même configuration que index.html, pour le footer) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: { extend: {
+        colors: { dark:'#0A0A0A', darkCard:'#121212', darkBorder:'#222222', accentOrange:'#ff6100', accentRed:'#c60909' },
+        fontFamily: { sans:['Inter','sans-serif'], montserrat:['Montserrat','sans-serif'] }
+      } }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script>document.documentElement.classList.add('js');  var modalGallery = [];
+  var modalIndex = 0;
+
+  function collectModalGallery() {
+    modalGallery = Array.prototype.slice.call(document.querySelectorAll('[data-gallery-src]')).map(function (el) {
+      return { src: el.getAttribute('data-gallery-src'), caption: el.getAttribute('data-gallery-caption') || '' };
+    });
+  }
+
+  function showModalImage(index) {
+    if (!modalGallery.length) collectModalGallery();
+    if (!modalGallery.length) return;
+    modalIndex = (index + modalGallery.length) % modalGallery.length;
+    var item = modalGallery[modalIndex];
+    var modalImg = document.getElementById('modal-img');
+    var modalCaption = document.getElementById('modal-caption');
+    var modalCounter = document.getElementById('modal-counter');
+    modalImg.src = item.src;
+    modalCaption.textContent = (item.caption ? item.caption + ' — ' : '') + 'Visuel anonymisé : logo et identité du client masqués par confidentialité.';
+    modalCounter.textContent = (modalIndex + 1) + ' / ' + modalGallery.length;
+  }
+
+  function openModal(imgSrc, caption) {
+    collectModalGallery();
+    var found = modalGallery.findIndex(function (item) { return item.src === imgSrc; });
+    if (found === -1) {
+      modalGallery = [{ src: imgSrc, caption: caption || '' }];
+      found = 0;
+    }
+    var modal = document.getElementById('image-modal');
+    showModalImage(found);
+    modal.classList.add('open');
+    document.body.classList.add('modal-open');
+  }
+
+  function navigateModal(direction) {
+    showModalImage(modalIndex + direction);
+  }
+
+  function closeModal() {
+    var modal = document.getElementById('image-modal');
+    modal.classList.remove('open');
+    document.body.classList.remove('modal-open');
+  }
+
+  document.addEventListener('keydown', function (e) {
+    var modal = document.getElementById('image-modal');
+    if (!modal.classList.contains('open')) return;
+    if (e.key === 'Escape') closeModal();
+    if (e.key === 'ArrowLeft') navigateModal(-1);
+    if (e.key === 'ArrowRight') navigateModal(1);
+  });
+
+  document.addEventListener('DOMContentLoaded', function () {
+    var modalImg = document.getElementById('modal-img');
+    if (!modalImg) return;
+    var touchStartX = null;
+    modalImg.addEventListener('touchstart', function (e) {
+      touchStartX = e.changedTouches[0].clientX;
+    }, { passive: true });
+    modalImg.addEventListener('touchend', function (e) {
+      if (touchStartX === null) return;
+      var deltaX = e.changedTouches[0].clientX - touchStartX;
+      touchStartX = null;
+      if (Math.abs(deltaX) < 45) return;
+      navigateModal(deltaX < 0 ? 1 : -1);
+    }, { passive: true });
+  });
+
+
+  function scrollOtherVisuals(direction) {
+    var track = document.getElementById('other-visuals-track');
+    if (!track) return;
+    track.scrollBy({ left: direction * Math.min(track.clientWidth * 0.85, 520), behavior: 'smooth' });
+  }
+</script>
+  <style>
+    :root{
+      --dark:#0A0A0A; --card:#121212; --border:#222222;
+      --orange:#ff6100; --red:#c60909;
+      --text:#f3f4f6; --muted:#9ca3af; --muted2:#d1d5db; --faint:#6b7280;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{background:var(--dark);color:var(--text);font-family:'Inter',system-ui,-apple-system,sans-serif;
+      -webkit-font-smoothing:antialiased;line-height:1.6;
+      padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+    ::selection{background:var(--orange);color:#fff}
+    h1,h2,h3,.mont{font-family:'Montserrat','Inter',sans-serif;color:#fff;line-height:1.15}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%}
+    .wrap{max-width:72rem;margin:0 auto;padding:0 1.5rem}
+    .wrap-wide{max-width:80rem;margin:0 auto;padding:0 1.5rem}
+    .wrap-narrow{max-width:56rem;margin:0 auto;padding:0 1.5rem}
+    .center{text-align:center}
+    .kicker{color:var(--orange);font-weight:600;font-size:.875rem;text-transform:uppercase;letter-spacing:.12em;display:block;margin-bottom:.75rem}
+    .lead{color:var(--muted);font-weight:300;font-size:1.125rem;line-height:1.75}
+    .grad{background:linear-gradient(to right,var(--orange),#fb923c,var(--red));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hidden{display:none!important}
+
+    /* Reveal : visible par défaut, animé seulement si JS actif */
+    .js .reveal{opacity:0;transform:translateY(30px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1)}
+    .js .reveal.active{opacity:1;transform:translateY(0)}
+    @media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+    .glow-orange{box-shadow:0 0 40px -10px rgba(255,97,0,.3)}
+    .glow-red{box-shadow:0 0 40px -10px rgba(198,9,9,.4)}
+
+    /* Header */
+    header{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(10,10,10,.82);
+      backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+    .header-in{height:6rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+    .logo{display:flex;align-items:center;gap:.875rem}
+    .logo img{height:3.5rem;width:auto;object-fit:contain;transition:transform .2s}
+    .logo:hover img{transform:scale(1.05)}
+    .logo-name{font-family:'Montserrat',sans-serif;font-weight:800;font-size:1.5rem;letter-spacing:-.02em;color:#fff}
+    .logo-name span{color:var(--orange)}
+    nav.main{display:flex;align-items:center;gap:2rem;font-size:.875rem;font-weight:500;color:var(--muted2)}
+    nav.main a{padding:.5rem 0;transition:color .2s}
+    nav.main a:hover{color:var(--orange)}
+    nav.main i{font-size:.75rem;color:var(--orange);margin-right:.375rem}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;border-radius:999px;
+      font-weight:700;transition:all .2s;cursor:pointer;border:1px solid transparent;text-align:center}
+    .btn-red{background:var(--red);color:#fff;box-shadow:0 10px 25px -8px rgba(198,9,9,.55)}
+    .btn-red:hover{background:#b91c1c;transform:translateY(-2px)}
+    .btn-ghost{background:var(--card);border-color:var(--border);color:#e5e7eb;font-weight:600}
+    .btn-ghost:hover{background:var(--border)}
+    .btn-outline{background:var(--dark);border-color:rgba(255,97,0,.6);color:#fff}
+    .btn-outline:hover{border-color:var(--orange)}
+    .btn-sm{padding:.75rem 1.5rem;font-size:.875rem}
+    .btn-lg{padding:1rem 2rem;font-size:1rem}
+    .btn-block{width:100%;padding:1rem;font-size:1rem}
+    #menu-btn{display:none;background:none;border:none;color:#fff;font-size:1.5rem;min-width:44px;min-height:44px;cursor:pointer}
+    #mobile-menu{background:var(--card);border-bottom:1px solid var(--border);padding:1.25rem 1.5rem}
+    #mobile-menu a{display:block;color:var(--muted2);font-weight:500;padding:.625rem 0}
+    #mobile-menu a:hover{color:var(--orange)}
+    #mobile-menu i{color:var(--orange);font-size:.75rem;margin-right:.375rem}
+    #mobile-menu .btn{margin-top:.75rem;width:100%;padding:.875rem;color:#fff}
+
+    /* Sections */
+    section{position:relative}
+    .band{background:rgba(18,18,18,.5);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+    .pad{padding:6rem 0}
+    .pad-lg{padding:7rem 0}
+    .halo{position:absolute;border-radius:50%;pointer-events:none;filter:blur(120px)}
+    .halo-o{background:rgba(255,97,0,.10)}
+    .halo-r{background:rgba(198,9,9,.10)}
+
+    /* Hero */
+    .hero{padding:11rem 0 5.5rem;overflow:hidden}
+    .badge{display:inline-flex;align-items:center;gap:.5rem;padding:.5rem 1rem;border-radius:999px;
+      background:var(--card);border:1px solid var(--border);margin-bottom:2rem;
+      font-size:.75rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted2)}
+    .badge .dot{width:.625rem;height:.625rem;border-radius:50%;background:var(--orange);animation:pulse 1.6s infinite}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+    .hero h1{font-weight:900;font-size:clamp(2.4rem,6vw,4.5rem);letter-spacing:-.02em;line-height:1.1;margin-bottom:2rem}
+    .hero .lead{max-width:48rem;margin:0 auto 3rem;font-size:clamp(1.05rem,2vw,1.25rem)}
+    .cta-row{display:flex;flex-wrap:wrap;gap:1.25rem;justify-content:center}
+    .checks{margin-top:3.5rem;display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem 2rem;font-size:.875rem;color:var(--muted)}
+    .checks i{color:var(--orange);margin-right:.5rem}
+
+    .grid2{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+    .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
+    h2.big{font-weight:700;font-size:clamp(1.9rem,4vw,3rem);letter-spacing:-.02em;margin-bottom:1.5rem}
+    h2.med{font-weight:700;font-size:clamp(1.8rem,3.5vw,2.4rem);line-height:1.25;margin-bottom:1.5rem}
+    .body-text{color:var(--muted);font-weight:300;line-height:1.75;margin-bottom:1.5rem}
+    .section-head{text-align:center;max-width:48rem;margin:0 auto 4rem}
+
+    .card{background:var(--card);border:1px solid var(--border);border-radius:1rem;padding:2rem;transition:border-color .25s}
+    .card:hover{border-color:var(--orange)}
+    .card-dark{background:var(--dark)}
+    .card .num{font-family:'Montserrat',sans-serif;font-weight:900;font-size:3rem;color:var(--orange);opacity:.3;transition:opacity .25s;line-height:1;margin-bottom:1.25rem}
+    .card:hover .num{opacity:1}
+    .card h3{font-weight:700;font-size:1.25rem;margin-bottom:.75rem}
+    .card p{color:var(--muted);font-size:.875rem;font-weight:300;line-height:1.7}
+    .card .icon{color:var(--orange);font-size:1.5rem;margin-bottom:1.25rem;display:block}
+    .card h3.lg{font-size:1.5rem;margin-bottom:1rem}
+
+    .pain{position:relative;border-radius:1rem}
+    .pain .warn{position:absolute;top:-1rem;right:-1rem;width:3rem;height:3rem;border-radius:.75rem;
+      background:var(--orange);color:var(--dark);display:flex;align-items:center;justify-content:center;font-size:1.25rem;box-shadow:0 10px 20px -8px rgba(0,0,0,.6)}
+    .pain h3{font-size:1.25rem;margin-bottom:1.5rem}
+    ul.tick{list-style:none;display:grid;gap:1rem;font-size:.875rem}
+    ul.tick li{display:flex;gap:.75rem;align-items:flex-start;color:var(--muted2)}
+    ul.tick i{margin-top:.2rem;font-size:1rem}
+    ul.tick .x{color:var(--red)} ul.tick .ok{color:var(--orange)}
+    ul.tick strong{color:#fff}
+
+    .deliverables{margin-top:3.5rem;background:var(--dark);border:1px solid var(--border);border-radius:1.5rem;padding:2.5rem}
+    .deliverables h3{font-size:1.5rem;margin-bottom:1.5rem}
+    .deliv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem 2rem;font-size:.875rem;color:var(--muted2)}
+    .deliv-grid span{display:flex;gap:.75rem}
+    .deliv-grid i{color:var(--orange);margin-top:.25rem}
+
+    .proof{background:var(--card);border:1px solid var(--border);border-radius:1.5rem;padding:2.5rem;box-shadow:0 25px 50px -20px rgba(0,0,0,.7);transition:border-color .25s}
+    .proof:hover{border-color:rgba(255,97,0,.5)}
+    .proof-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid var(--border)}
+    .proof h3{font-size:1.5rem}
+    .proof .sub{color:var(--orange);font-size:.875rem;margin-top:.25rem}
+    .stats{display:flex;gap:2rem}
+    .stat{text-align:right}
+    .stat small{display:block;font-size:.625rem;color:var(--faint);text-transform:uppercase;letter-spacing:.15em;margin-bottom:.25rem}
+    .stat b{font-family:'Montserrat',sans-serif;font-weight:900;font-size:1.875rem;line-height:1;color:#e5e7eb}
+    .stat b.o{color:var(--orange)}
+    .proof p{color:var(--muted);font-weight:300;line-height:1.75;margin-top:1.5rem}
+    .proof .cta-row{justify-content:flex-start;margin-top:2rem;gap:1rem}
+
+    .pricing{display:grid;grid-template-columns:1fr 1fr;gap:2rem;max-width:56rem;margin:0 auto;align-items:stretch}
+    .plan{background:var(--dark);border:1px solid var(--border);border-radius:1.5rem;padding:2.5rem;display:flex;flex-direction:column;position:relative}
+    .plan.featured{border:2px solid var(--orange)}
+    .plan .flag{position:absolute;top:-1rem;right:2rem;background:var(--orange);color:var(--dark);
+      font-weight:900;font-size:.75rem;padding:.375rem 1rem;border-radius:999px;text-transform:uppercase;letter-spacing:.06em}
+    .plan .tag{align-self:flex-start;font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;
+      color:var(--muted);background:var(--card);border:1px solid var(--border);padding:.25rem .75rem;border-radius:999px;margin-bottom:1.5rem}
+    .plan.featured .tag{color:var(--orange);background:rgba(255,97,0,.1);border-color:transparent}
+    .plan h3{font-size:1.875rem;margin-bottom:.5rem}
+    .plan .desc{color:var(--muted);font-size:.875rem;font-weight:300;margin-bottom:2rem}
+    .price{display:flex;align-items:baseline;gap:.5rem;margin-bottom:2rem;flex-wrap:wrap}
+    .price b{font-family:'Montserrat',sans-serif;font-weight:900;font-size:3rem;color:#fff;line-height:1}
+    .price span{color:var(--muted);font-size:.875rem}
+    .plan ul.tick{margin-bottom:2rem}
+    .plan .volume{margin-top:auto;padding-top:1.5rem;border-top:1px solid var(--border);margin-bottom:2.5rem;
+      display:flex;justify-content:space-between;align-items:center;font-size:.875rem}
+    .plan .volume small{color:var(--muted);font-weight:300;font-size:.75rem;text-transform:uppercase;letter-spacing:.08em}
+    .plan .volume b{color:var(--orange);font-family:'Montserrat',sans-serif;font-weight:900}
+    .fineprint{text-align:center;color:var(--faint);font-size:.875rem;font-weight:300;margin-top:2.5rem}
+
+    .faq-list{display:grid;gap:1rem}
+    .faq-item{background:var(--card);border:1px solid var(--border);border-radius:1rem;overflow:hidden}
+    .faq-btn{width:100%;background:none;border:none;cursor:pointer;padding:1.5rem;text-align:left;
+      display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:44px;
+      font-family:'Montserrat',sans-serif;font-weight:700;color:#fff;font-size:1rem}
+    .faq-btn i{color:var(--orange);transition:transform .3s;flex-shrink:0}
+    .faq-btn i.rot{transform:rotate(180deg)}
+    .faq-body{padding:0 1.5rem 1.5rem;color:var(--muted);font-size:.875rem;font-weight:300;line-height:1.75}
+
+    .final{overflow:hidden}
+    .final h2{font-weight:900;font-size:clamp(2rem,5vw,3.2rem);letter-spacing:-.02em;margin-bottom:1.5rem}
+    .final .lead{max-width:42rem;margin:0 auto 2.5rem}
+
+
+    .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:.625rem}
+    .chips span{padding:.5rem 1rem;border-radius:999px;background:var(--card);border:1px solid var(--border);font-size:.8125rem;font-weight:500;color:var(--muted2)}
+    @media (max-width:900px){
+      .grid4{grid-template-columns:1fr 1fr}
+      .grid3,.deliv-grid{grid-template-columns:1fr}
+      .grid2,.pricing{grid-template-columns:1fr}
+    }
+    @media (max-width:767px){
+      nav.main{display:none}
+      #menu-btn{display:block}
+      .header-cta{display:none}
+      .hero{padding:9.5rem 0 4rem}
+      .pad,.pad-lg{padding:4.5rem 0}
+      .cta-row .btn{width:100%}
+      .proof .cta-row .btn{width:100%}
+      .plan,.proof,.deliverables{padding:1.75rem}
+      .logo-name{font-size:1.25rem}
+      .logo img{height:2.75rem}
+    }
+    @media (min-width:768px){#mobile-menu{display:none!important}}
+      .proof-layout{display:grid;grid-template-columns:minmax(240px,340px) 1fr;gap:2.5rem;align-items:center}
+    .proof-visual{display:block;max-width:340px;margin:0 auto;width:100%}
+    .proof-visual-frame{display:block;position:relative;width:100%;padding:0;cursor:pointer;text-align:left;font:inherit;border:1px solid rgba(255,97,0,.45);border-radius:1.25rem;padding:.5rem;background:linear-gradient(180deg,rgba(255,97,0,.16),rgba(18,18,18,.4));box-shadow:0 24px 50px -24px rgba(255,97,0,.45)}
+    .proof-visual img{display:block;width:100%;height:auto;border-radius:.9rem}
+    .proof-visual-badge{position:absolute;top:.75rem;left:.75rem;white-space:nowrap;background:var(--orange);color:var(--dark);font-size:.65rem;font-weight:900;letter-spacing:.06em;text-transform:uppercase;padding:.3rem .65rem;border-radius:999px;z-index:1}
+    .proof-visual figcaption{color:var(--faint);font-size:.8rem;text-align:center;margin-top:.85rem;line-height:1.5}
+    @media (max-width:767px){.proof-layout{grid-template-columns:1fr;gap:2rem}.proof-visual{max-width:300px}}
+    .proof-visual-overlay{position:absolute;inset:.5rem;border-radius:.9rem;background:rgba(0,0,0,.45);opacity:0;transition:opacity .2s;display:flex;align-items:center;justify-content:center;pointer-events:none}
+    .proof-visual-frame:hover .proof-visual-overlay,.proof-visual-frame:focus-visible .proof-visual-overlay{opacity:1}
+    .proof-visual-overlay span{background:var(--orange);color:var(--dark);font-weight:800;font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;padding:.45rem .8rem;border-radius:999px}
+    .image-modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:1rem;background:rgba(0,0,0,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+    .image-modal.open{display:flex}
+    .image-modal-card{position:relative;width:min(92vw,620px);max-height:92vh;background:var(--card);border:1px solid var(--border);border-radius:1.5rem;padding:1rem;text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.65)}
+    .image-modal-card img{display:block;max-width:100%;max-height:78vh;width:auto;height:auto;margin:.5rem auto 0;border-radius:1rem;object-fit:contain;cursor:grab;touch-action:pan-y}
+    .image-modal-close{position:absolute;top:1rem;right:1rem;z-index:2;width:2.75rem;height:2.75rem;border-radius:999px;border:1px solid var(--border);background:var(--dark);color:#d1d5db;font-size:1.25rem;cursor:pointer;display:flex;align-items:center;justify-content:center}
+    .image-modal-close:hover{color:#fff;border-color:var(--orange)}
+    .image-modal-caption{color:var(--muted);font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;margin-top:1rem}
+    .image-modal-nav{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:2.9rem;height:2.9rem;border-radius:999px;border:1px solid var(--border);background:rgba(10,10,10,.88);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
+    .image-modal-nav:hover{border-color:var(--orange);color:var(--orange)}
+    .image-modal-prev{left:.75rem}.image-modal-next{right:.75rem}
+    .image-modal-counter{color:var(--faint);font-size:.8rem;font-weight:700;margin-top:.6rem}
+    @media (max-width:640px){.image-modal-nav{width:2.6rem;height:2.6rem}.image-modal-prev{left:.35rem}.image-modal-next{right:.35rem}}
+    body.modal-open{overflow:hidden}
+    .other-visuals{margin-top:1.5rem;background:var(--card);border:1px solid var(--border);border-radius:1.25rem;padding:1.25rem}
+    .other-visuals-head{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1rem}
+    .other-visuals-head h3{font-size:1.05rem}
+    .other-visuals-nav{display:flex;gap:.5rem}
+    .other-visuals-btn{width:2.5rem;height:2.5rem;border-radius:999px;border:1px solid var(--border);background:var(--dark);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
+    .other-visuals-btn:hover{border-color:var(--orange);color:var(--orange)}
+    .other-visuals-track{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:.25rem .1rem .75rem;scrollbar-width:thin;scrollbar-color:var(--orange) var(--dark)}
+    .other-visuals-track::-webkit-scrollbar{height:.45rem}
+    .other-visuals-track::-webkit-scrollbar-track{background:var(--dark);border-radius:999px}
+    .other-visuals-track::-webkit-scrollbar-thumb{background:var(--orange);border-radius:999px}
+    .other-visual{flex:0 0 220px;scroll-snap-align:start;border:1px solid rgba(255,97,0,.4);border-radius:1rem;padding:.45rem;background:var(--dark);cursor:pointer}
+    .other-visual img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:.75rem}
+    .other-visuals-hint{color:var(--faint);font-size:.8rem;margin-top:.25rem}
+    @media (max-width:767px){.other-visual{flex-basis:min(68vw,250px)}.other-visuals{padding:1rem}}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="wrap-wide header-in">
+    <a class="logo" href="index.html" aria-label="Créastudio Ads — Accueil">
+      <img src="logo.png" alt="Créastudio Logo" onerror="this.style.display='none'">
+      <span class="logo-name">CRÉASTUDIO<span>.</span></span>
+    </a>
+    <nav class="main" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="resultats.html"><i class="fa-solid fa-chart-line"></i>Résultats</a>
+      <a href="blog/index.html"><i class="fa-solid fa-pen-nib"></i>Blog</a>
+    </nav>
+    <div style="display:flex;align-items:center;gap:1rem">
+      <a class="btn btn-red btn-sm header-cta" href="index.html#contact">Réserver un Audit</a>
+      <button id="menu-btn" aria-label="Ouvrir le menu" aria-expanded="false">&#9776;</button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="hidden">
+    <a href="index.html">Accueil</a>
+    <a href="resultats.html"><i class="fa-solid fa-chart-line"></i>Résultats</a>
+    <a href="blog/index.html"><i class="fa-solid fa-pen-nib"></i>Blog</a>
+    <a class="btn btn-red" href="index.html#contact">Réserver un Audit</a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="halo halo-o" style="width:600px;height:600px;top:-10%;left:50%;transform:translateX(-50%)"></div>
+  <div class="halo halo-r" style="width:400px;height:400px;top:20%;right:2rem"></div>
+  <div class="wrap center" style="position:relative;z-index:1">
+    <div class="badge reveal"><span class="dot"></span>Statiques &amp; carrousels Meta Ads</div>
+    <h1 class="reveal">Des statiques Meta Ads pensées pour générer<br><span class="grad">des demandes qualifiées.</span></h1>
+    <p class="lead reveal">Entreprises, media buyers et agences, tous secteurs confondus : je m’occupe des angles et de la production de vos visuels Facebook et Instagram, en 4:5 et 9:16. Pas des visuels « jolis » : des créas construites pour arrêter le scroll, parler à la bonne personne et donner envie de demander un devis, un appel ou un rendez-vous.</p>
+    <div class="cta-row reveal">
+      <a class="btn btn-red btn-lg glow-red" href="index.html#contact">Demander mes statiques <i class="fa-solid fa-arrow-right"></i></a>
+      <a class="btn btn-ghost btn-lg" href="#tarifs">Voir les offres</a>
+    </div>
+    <div class="checks reveal">
+      <span><i class="fa-solid fa-check"></i>Angles réellement distincts</span>
+      <span><i class="fa-solid fa-check"></i>Formats 4:5 &amp; 9:16</span>
+      <span><i class="fa-solid fa-check"></i>Lisibles sur mobile</span>
+      <span><i class="fa-solid fa-check"></i>Prêtes à tester</span>
+    </div>
+  </div>
+</section>
+
+<section class="pad" style="padding-bottom:0"><div class="wrap center reveal"><p style="color:var(--muted);font-size:.875rem;margin-bottom:1.25rem">Tous secteurs, en B2B comme en B2C :</p><div class="chips"><span>Services</span><span>Commerce</span><span>E-commerce</span><span>Formation</span><span>Immobilier</span><span>Santé &amp; bien-être</span><span>Restauration</span><span>Artisanat</span><span>B2B</span><span>B2C</span><span>Génération de leads</span></div></div></section>
+
+<!-- Méthode + livrables -->
+<section id="methode" class="band pad">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">Méthode</span>
+      <h2 class="big">Vous gardez la campagne.<br>Je produis les visuels.</h2>
+      <p class="lead">À partir de votre brief, je crée des statiques et carrousels adaptés à votre offre, votre cible et le type de demandes que vous voulez recevoir, quel que soit votre secteur.</p>
+    </div>
+    <div class="grid3">
+      <div class="card card-dark reveal"><i class="fa-solid fa-file-lines icon"></i><h3 class="lg">1. Vous envoyez le brief</h3><p>Votre offre, votre cible, votre marché, vos éléments de marque et, si vous en avez, vos photos et vos créas déjà testées.</p></div>
+      <div class="card card-dark reveal"><i class="fa-solid fa-pen-nib icon"></i><h3 class="lg">2. Je crée les visuels</h3><p>Plusieurs concepts distincts à tester, composés uniquement avec les informations que vous avez validées : interpellation claire, bénéfice concret, appel à l’action explicite.</p></div>
+      <div class="card card-dark reveal"><i class="fa-solid fa-circle-check icon"></i><h3 class="lg">3. Vous diffusez</h3><p>Vous recevez les fichiers en 4:5 et 9:16, contrôlés avant envoi : lisibilité mobile, contraste, orthographe et marges de sécurité Meta.</p></div>
+    </div>
+    <div class="deliverables reveal">
+      <h3>Ce que vous recevez à chaque livraison</h3>
+      <div class="deliv-grid">
+        <span><i class="fa-solid fa-check"></i>Des concepts pensés pour votre offre et votre cible</span>
+        <span><i class="fa-solid fa-check"></i>Des angles distincts, pas des variantes cosmétiques</span>
+        <span><i class="fa-solid fa-check"></i>Statiques et carrousels Meta Ads</span>
+        <span><i class="fa-solid fa-check"></i>Formats 4:5 et 9:16 pour tous les placements</span>
+        <span><i class="fa-solid fa-check"></i>Fichiers prêts à diffuser, sans retouche de votre côté</span>
+        <span><i class="fa-solid fa-check"></i>Contrôle lisibilité, orthographe et conformité avant envoi</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Preuve -->
+<section class="pad">
+  <div class="wrap">
+    <div class="section-head reveal" style="margin-bottom:3.5rem">
+      <span class="kicker">Preuve terrain</span>
+      <h2 class="med" style="margin-bottom:1rem">Un exemple concret, parmi d’autres secteurs.</h2>
+      <p style="color:var(--muted);font-size:.875rem">Pas de promesse de résultats : un cas réel, dans le solaire, de statiques construites avec cette méthode. Le même travail s’applique à votre marché.</p>
+    </div>
+    <div class="proof reveal">
+      <div class="proof-layout">
+        <figure class="proof-visual">
+          <button type="button" class="proof-visual-frame" data-gallery-src="cas 1.png" data-gallery-caption="Visuel publicitaire — 50+ leads qualifiés en moins de 2 jours" onclick="openModal('cas 1.png', 'Visuel publicitaire — 50+ leads qualifiés en moins de 2 jours')" aria-label="Agrandir le visuel du cas">
+            <span class="proof-visual-badge">Visuel du cas</span>
+            <img src="cas%201.png" alt="Visuel publicitaire Meta Ads ayant généré plus de 50 leads qualifiés en moins de 2 jours" loading="lazy">
+            <span class="proof-visual-overlay"><span><i class="fa-solid fa-magnifying-glass-plus"></i> Agrandir</span></span>
+          </button>
+          <figcaption><i class="fa-solid fa-expand" style="color:var(--orange)"></i> Cliquer pour agrandir</figcaption>
+        </figure>
+        <div>
+      <div class="proof-top">
+        <div>
+          <h3>50+ leads qualifiés en moins de 2 jours</h3>
+          <p class="sub">Exemple dans le solaire, pour un client du partenaire Raven Agency</p>
+        </div>
+        <div class="stats">
+          <div class="stat"><small>CPL</small><b class="o">6,50&nbsp;€</b></div>
+          <div class="stat"><small>Durée</small><b>48h</b></div>
+        </div>
+      </div>
+      <p>Angles distincts, interpellation directe des professionnels visés, formats 4:5 et 9:16 prêts à tester : c’est cette combinaison qui a alimenté la campagne. Le détail du cas est raconté dans l’article dédié.</p>
+      <div class="cta-row">
+        <a class="btn btn-outline btn-sm" style="padding:.875rem 1.5rem" href="articles/meta-ads-50-prospects-en-2-jours.html">Lire l’étude de cas <i class="fa-solid fa-arrow-right" style="color:var(--orange)"></i></a>
+        <a class="btn btn-ghost btn-sm" style="padding:.875rem 1.5rem" href="resultats.html"><i class="fa-solid fa-chart-line" style="color:var(--orange)"></i> Voir la page Résultats</a>
+      </div>
+        </div>
+      </div>
+    </div>
+    <div class="other-visuals reveal">
+      <div class="other-visuals-head"><h3>Autres visuels</h3>
+        <div class="other-visuals-nav" aria-label="Faire défiler les autres visuels">
+          <button type="button" class="other-visuals-btn" onclick="scrollOtherVisuals(-1)" aria-label="Visuels précédents"><i class="fa-solid fa-chevron-left"></i></button>
+          <button type="button" class="other-visuals-btn" onclick="scrollOtherVisuals(1)" aria-label="Visuels suivants"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+      <div class="other-visuals-track" id="other-visuals-track">
+        <button type="button" class="other-visual" data-gallery-src="cas 2.png" data-gallery-caption="Visuel publicitaire" onclick="openModal('cas 2.png', 'Visuel publicitaire')" aria-label="Agrandir un autre visuel publicitaire">
+          <img src="cas%202.png" alt="Autre visuel publicitaire Meta Ads" loading="lazy">
+        </button>
+        <!-- Ajouter ici les prochains visuels, sans données associées. Même avec 8 visuels, une seule ligne défilante, navigable en plein écran. -->
+      </div>
+      <p class="other-visuals-hint">Faites défiler pour voir les autres visuels. Cliquez sur une image pour l’agrandir.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Offres -->
+<section id="tarifs" class="band pad">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">Offres</span>
+      <h2 class="big">Deux façons de démarrer.</h2>
+      <p class="lead">Tester sur une campagne, ou installer un flux régulier de nouvelles créas.</p>
+    </div>
+    <div class="pricing">
+      <div class="plan reveal">
+        <span class="tag">Test &amp; validation</span>
+        <h3>Pack Découverte</h3>
+        <p class="desc">Pour tester la méthode sur une offre ou une campagne, sans engagement.</p>
+        <div class="price"><b>200&nbsp;€</b><span>/ paiement unique</span></div>
+        <ul class="tick">
+          <li><i class="fa-solid fa-check ok"></i><span><strong>Angles distincts</strong> à partir de votre brief.</span></li>
+          <li><i class="fa-solid fa-check ok"></i><span><strong>4 visuels distincts</strong> déclinés en 4:5 et 9:16.</span></li>
+          <li><i class="fa-solid fa-check ok"></i><span><strong>Livraison sous 48 à 72 h</strong> après réception du brief et des assets.</span></li>
+          <li><i class="fa-solid fa-check ok"></i><span>Fichiers prêts à importer dans le gestionnaire de publicités.</span></li>
+        </ul>
+        <div class="volume"><small>Volume livré</small><b>8 fichiers</b></div>
+        <a class="btn btn-ghost btn-block" href="index.html#contact">Commencer par un test</a>
+      </div>
+      <div class="plan featured glow-orange reveal">
+        <span class="flag">Recommandé</span>
+        <span class="tag">Flux régulier</span>
+        <h3>Pack Partenaire</h3>
+        <p class="desc">Pour renouveler vos angles chaque mois et lutter contre la fatigue créative, sans recruter.</p>
+        <div class="price"><b>800&nbsp;€</b><span>/ mois, engagement 3 mois</span></div>
+        <ul class="tick">
+          <li><i class="fa-solid fa-check ok"></i><span><strong>Nouveaux angles</strong> en continu, au fil de vos campagnes.</span></li>
+          <li><i class="fa-solid fa-check ok"></i><span><strong>Production cadencée</strong> selon vos priorités et vos lancements.</span></li>
+          <li><i class="fa-solid fa-check ok"></i><span><strong>Déclinaisons 4:5 et 9:16</strong> sur chaque visuel.</span></li>
+          <li><i class="fa-solid fa-check ok"></i><span>Marque blanche possible pour les media buyers et agences.</span></li>
+        </ul>
+        <div class="volume"><small>Volume livré</small><b>40 visuels / mois</b></div>
+        <a class="btn btn-red btn-block glow-red" href="index.html#contact">Devenir partenaire</a>
+      </div>
+    </div>
+    <p class="fineprint reveal">Ces offres portent sur la production créative. Les résultats de campagne dépendent aussi de l’offre, du ciblage et du budget média : aucune garantie de CPL n’est promise.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="pad">
+  <div class="wrap-narrow" style="max-width:56rem">
+    <div class="section-head reveal" style="margin-bottom:3.5rem">
+      <span class="kicker">Questions fréquentes</span>
+      <h2 class="med" style="margin-bottom:0">Ce qu’on me demande avant de commander des statiques.</h2>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <button class="faq-btn" aria-expanded="false"><span>Sur quels secteurs travaillez-vous ?</span><i class="fa-solid fa-chevron-down"></i></button>
+        <div class="faq-body hidden">Des secteurs variés : services, commerce, e-commerce, formation, immobilier, santé et bien-être, restauration, artisanat, B2B, B2C et génération de leads. Je m’adapte à votre marché plutôt que de limiter l’offre à une seule niche — sans prétendre une expertise égale dans tous les secteurs. Le travail reste le même : angles distincts, interpellation claire de la cible, production et contrôle des visuels.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-btn" aria-expanded="false"><span>Quels sont les délais de livraison ?</span><i class="fa-solid fa-chevron-down"></i></button>
+        <div class="faq-body hidden">Pour le Pack Découverte, livraison sous 48 à 72 h après réception du brief et des éléments graphiques. En Pack Partenaire, les livraisons sont cadencées selon un calendrier convenu ensemble, en fonction de vos lancements.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-btn" aria-expanded="false"><span>Quels formats sont livrés ?</span><i class="fa-solid fa-chevron-down"></i></button>
+        <div class="faq-body hidden">Chaque visuel est décliné en 4:5 pour le fil Facebook et Instagram, et en 9:16 pour les stories et reels, en respectant les zones de sécurité de Meta. Statiques et carrousels, fichiers prêts à importer dans le gestionnaire de publicités.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-btn" aria-expanded="false"><span>De quoi avez-vous besoin pour démarrer ?</span><i class="fa-solid fa-chevron-down"></i></button>
+        <div class="faq-body hidden">D’un brief court : votre offre, votre cible, votre marché, vos éléments de marque (logo, couleurs, photos si vous en avez) et, si possible, les créas déjà testées avec leurs résultats. Le reste — angles et composition — est pris en charge ici.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-btn" aria-expanded="false"><span>À qui appartiennent les fichiers livrés ?</span><i class="fa-solid fa-chevron-down"></i></button>
+        <div class="faq-body hidden">À vous. Vous pouvez diffuser, modifier et réutiliser les visuels sur vos comptes publicitaires. De notre côté, nous nous réservons uniquement le droit de présenter certains visuels ou résultats sur notre site et nos pages, sous forme anonymisée : sans nom, sans logo et sans aucune information permettant d’identifier le client ou l’agence — sauf confidentialité totale convenue explicitement avant le démarrage.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-btn" aria-expanded="false"><span>Mes visuels peuvent-ils apparaître dans votre portfolio ?</span><i class="fa-solid fa-chevron-down"></i></button>
+        <div class="faq-body hidden">Créastudio Ads se réserve le droit de présenter certains visuels ou résultats sur son site et ses pages, uniquement sous forme anonymisée : sans nom, sans logo et sans rien qui permette d’identifier votre entreprise ou vos clients. Si une confidentialité totale est nécessaire sur un dossier, elle peut être convenue explicitement avant le démarrage.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-btn" aria-expanded="false"><span>Je suis media buyer : puis-je travailler en marque blanche ?</span><i class="fa-solid fa-chevron-down"></i></button>
+        <div class="faq-body hidden">Oui. Les visuels sont alors livrés sans logo ni mention Créastudio, et vous les présentez à vos clients comme ceux de votre équipe. Le fonctionnement complet est décrit sur la page <a href="creative-strategist-media-buyers.html" style="color:var(--orange);text-decoration:underline">Creative strategist pour media buyers en marque blanche</a>.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA final -->
+<section class="band final pad">
+  <div class="halo halo-o" style="width:500px;height:500px;top:50%;left:50%;transform:translate(-50%,-50%)"></div>
+  <div class="wrap-narrow center reveal" style="position:relative;z-index:1">
+    <h2>Vos prochaines demandes<br><span class="grad">commencent par un visuel.</span></h2>
+    <p class="lead">Décrivez votre offre, votre cible et ce que vous avez déjà testé. Réponse avec une proposition concrète, sans engagement.</p>
+    <a class="btn btn-red btn-lg glow-red" href="index.html#contact">Prendre contact <i class="fa-solid fa-arrow-right"></i></a>
+  </div>
+</section>
+
+<!-- 9. Footer Style Agence d'Élite (Liens mis à jour) -->
+    <footer class="bg-dark border-t border-darkBorder pt-20 pb-12">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-12 pb-16 border-b border-darkBorder">
+            <div class="md:col-span-2 space-y-4">
+                <div class="flex items-center gap-3.5">
+                    <img src="logo.png" alt="Créastudio Logo" class="h-10 w-auto object-contain" onerror="this.src='https://placehold.co/40x40/ff6100/ffffff?text=C'">
+                    <span class="font-montserrat font-extrabold text-xl tracking-tight text-white">CRÉASTUDIO<span class="text-accentOrange">.</span></span>
+                </div>
+                <p class="text-gray-400 text-sm font-light max-w-sm leading-relaxed">
+                    Studio d'ingénierie publicitaire et de Creative Strategy ultra-spécialisé dans la conception de visuels Meta Ads à haute performance pour la génération de prospects.
+                </p>
+                <div class="pt-2 flex items-center gap-4">
+                    <a href="mailto:mail.creastudio@gmail.com" title="Envoyer un email" class="w-10 h-10 rounded-full bg-darkCard border border-darkBorder flex items-center justify-center text-gray-300 hover:text-accentOrange hover:border-accentOrange transition-colors"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="https://www.linkedin.com/in/j%C3%A9r%C3%A9my-sautron-3428b4269/" target="_blank" rel="noopener noreferrer" title="LinkedIn" class="w-10 h-10 rounded-full bg-darkCard border border-darkBorder flex items-center justify-center text-gray-300 hover:text-accentOrange hover:border-accentOrange transition-colors"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://www.facebook.com/profile.php?id=61560014023079" target="_blank" rel="noopener noreferrer" title="Facebook" class="w-10 h-10 rounded-full bg-darkCard border border-darkBorder flex items-center justify-center text-gray-300 hover:text-accentOrange hover:border-accentOrange transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+                </div>
+            </div>
+            <div class="space-y-4">
+                <h4 class="font-montserrat font-bold text-white text-sm uppercase tracking-wider">Pages</h4>
+                <ul class="space-y-2.5 text-sm text-gray-400 font-light">
+                    <li><a href="index.html" class="hover:text-accentOrange transition-colors">Accueil</a></li>
+                    <li><a href="resultats.html" class="hover:text-accentOrange transition-colors">Résultats</a></li>
+                    <li><a href="creative-strategist-media-buyers.html" class="hover:text-accentOrange transition-colors">Media buyers en marque blanche</a></li>
+                    <li><a href="statiques-meta-ads-generation-leads.html" class="hover:text-accentOrange transition-colors">Statiques pour generation de leads</a></li>
+                    <li><a href="visuels-publicitaires-meta-ads-solaire.html" class="hover:text-accentOrange transition-colors">Visuels Meta Ads pour le solaire</a></li>
+                    <li><a href="visuels-publicitaires-meta-ads-cuisinistes.html" class="hover:text-accentOrange transition-colors">Visuels Meta Ads pour les cuisinistes</a></li>
+                    <li><a href="blog/index.html" class="hover:text-accentOrange transition-colors">Blog</a></li>
+                    <li><a href="index.html#tarifs" class="hover:text-accentOrange transition-colors">Tarifs</a></li>
+                </ul>
+            </div>
+            <div class="space-y-4">
+                <h4 class="font-montserrat font-bold text-white text-sm uppercase tracking-wider">Informations</h4>
+                <ul class="space-y-2.5 text-sm text-gray-400 font-light">
+                    <li><a href="index.html#contact" class="hover:text-accentOrange transition-colors font-medium text-white">Réserver un Audit</a></li>
+                    <li><a href="mailto:mail.creastudio@gmail.com" class="hover:text-accentOrange transition-colors">mail.creastudio@gmail.com</a></li>
+                    <li><a href="mentions-legales.html" class="hover:text-accentOrange transition-colors">Mentions Légales</a></li>
+                    <li><a href="confidentialite.html" class="hover:text-accentOrange transition-colors">Politique de Confidentialité</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500 font-light">
+            <p>&copy; 2026 Créastudio. Tous droits réservés.</p>
+        </div>
+    </div>
+</footer>
+
+<script>
+  var menuBtn = document.getElementById('menu-btn');
+  var mobileMenu = document.getElementById('mobile-menu');
+  function closeMenu() {
+    mobileMenu.classList.add('hidden');
+    menuBtn.setAttribute('aria-expanded', 'false');
+    menuBtn.innerHTML = '&#9776;';
+  }
+  menuBtn.addEventListener('click', function () {
+    var open = mobileMenu.classList.toggle('hidden') === false;
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.innerHTML = open ? '&#10005;' : '&#9776;';
+  });
+  mobileMenu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', closeMenu); });
+
+  var reveals = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) { entry.target.classList.add('active'); observer.unobserve(entry.target); }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+    reveals.forEach(function (el) { observer.observe(el); });
+  } else {
+    reveals.forEach(function (el) { el.classList.add('active'); });
+  }
+  /* Filet de sécurité : rien ne reste invisible, même sans scroll. */
+  setTimeout(function () {
+    reveals.forEach(function (el) { el.classList.add('active'); });
+  }, 1000);
+
+  document.querySelectorAll('.faq-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var body = btn.nextElementSibling;
+      var icon = btn.querySelector('i');
+      var willOpen = body.classList.contains('hidden');
+      document.querySelectorAll('.faq-body').forEach(function (b) { b.classList.add('hidden'); });
+      document.querySelectorAll('.faq-btn').forEach(function (b) {
+        b.setAttribute('aria-expanded', 'false');
+        var i = b.querySelector('i'); if (i) i.classList.remove('rot');
+      });
+      if (willOpen) {
+        body.classList.remove('hidden');
+        btn.setAttribute('aria-expanded', 'true');
+        if (icon) icon.classList.add('rot');
+      }
+    });
+  });
+</script>
+  <!-- Modale d'agrandissement du visuel, inspirée de resultats.html -->
+  <div id="image-modal" class="image-modal" role="dialog" aria-modal="true" aria-label="Agrandissement du visuel" onclick="closeModal()">
+    <div class="image-modal-card" onclick="event.stopPropagation()">
+      <button type="button" class="image-modal-close" onclick="closeModal()" aria-label="Fermer l’agrandissement">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <button type="button" class="image-modal-nav image-modal-prev" onclick="navigateModal(-1)" aria-label="Visuel précédent"><i class="fa-solid fa-chevron-left"></i></button>
+      <img id="modal-img" src="" alt="Agrandissement du visuel publicitaire">
+      <button type="button" class="image-modal-nav image-modal-next" onclick="navigateModal(1)" aria-label="Visuel suivant"><i class="fa-solid fa-chevron-right"></i></button>
+      <p id="modal-caption" class="image-modal-caption"></p>
+      <p id="modal-counter" class="image-modal-counter"></p>
+    </div>
+  </div>
+  <a class="sticky-cta" href="index.html#contact">Demander mes visuels solaires <i class="fa-solid fa-arrow-right"></i></a>
+</body>
+</html>
