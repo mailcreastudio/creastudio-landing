@@ -195,12 +195,12 @@
     .faq-btn i.rot{transform:rotate(180deg)}
     .faq-body{padding:0 1.5rem 1.5rem;color:var(--muted);font-size:.875rem;font-weight:300;line-height:1.75}
 
-    .proof-visual{display:block;max-width:240px;margin:2rem auto 0;width:100%}
+    .proof-body{display:grid;grid-template-columns:240px 1fr;gap:2rem;align-items:start;margin-top:2rem}.proof-side{display:flex;flex-direction:column;gap:1.5rem}.proof-visual{display:block;width:100%}
     .proof-visual-frame{display:block;position:relative;width:100%;cursor:pointer;text-align:left;font:inherit;border:1px solid rgba(255,97,0,.45);border-radius:1.25rem;padding:.5rem;background:linear-gradient(180deg,rgba(255,97,0,.16),rgba(18,18,18,.4));box-shadow:0 24px 50px -24px rgba(255,97,0,.45)}
     .proof-visual img{display:block;width:100%;height:auto;border-radius:.9rem}
     .proof-visual-badge{position:absolute;top:.75rem;left:.75rem;white-space:nowrap;background:var(--orange);color:var(--dark);font-size:.65rem;font-weight:900;letter-spacing:.06em;text-transform:uppercase;padding:.3rem .65rem;border-radius:999px;z-index:1}
     .proof-visual figcaption{color:var(--faint);font-size:.8rem;text-align:center;margin-top:.85rem;line-height:1.5}
-    @media (max-width:767px){.proof-visual{max-width:220px}}
+    @media (max-width:767px){.proof-body{grid-template-columns:150px 1fr;gap:1rem}}
     .proof-visual-overlay{position:absolute;inset:.5rem;border-radius:.9rem;background:rgba(0,0,0,.45);opacity:0;transition:opacity .2s;display:flex;align-items:center;justify-content:center;pointer-events:none}
     .proof-visual-frame:hover .proof-visual-overlay,.proof-visual-frame:focus-visible .proof-visual-overlay{opacity:1}
     .proof-visual-overlay span{background:var(--orange);color:var(--dark);font-weight:800;font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;padding:.45rem .8rem;border-radius:999px}
@@ -367,18 +367,21 @@
           <div class="stat"><small>Durée</small><b>48h</b></div>
         </div>
       </div>
+      <div class="proof-body">
       <figure class="proof-visual">
         <button type="button" class="proof-visual-frame" id="proof-visual-btn" aria-label="Agrandir le visuel du cas">
           <span class="proof-visual-badge">Visuel du cas</span>
           <img src="cas 1.png" alt="Visuel publicitaire solaire — 50+ leads qualifiés en moins de 2 jours" loading="lazy">
           <span class="proof-visual-overlay"><span><i class="fa-solid fa-magnifying-glass-plus"></i> Agrandir</span></span>
         </button>
-        <figcaption>Cliquez pour agrandir. Visuel anonymisé : logo et identité du client masqués par confidentialité.</figcaption>
       </figure>
-      <p style="margin-top:2rem">Créas produites en marque blanche pour l’agence, qui a gardé la main sur la campagne et la relation avec son client final. Le détail du cas est raconté dans l’article dédié.</p>
+      <div class="proof-side">
+      <p>Créas produites en marque blanche pour l’agence, qui a gardé la main sur la campagne et la relation avec son client final. Le détail du cas est raconté dans l’article dédié.</p>
       <div class="cta-row">
         <a class="btn btn-outline btn-sm" style="padding:.875rem 1.5rem" href="articles/meta-ads-50-prospects-en-2-jours.html">Lire l’étude de cas <i class="fa-solid fa-arrow-right" style="color:var(--orange)"></i></a>
         <a class="btn btn-ghost btn-sm" style="padding:.875rem 1.5rem" href="resultats.html"><i class="fa-solid fa-chart-line" style="color:var(--orange)"></i> Voir la page Résultats</a>
+      </div>
+      </div>
       </div>
     </div>
   </div>
